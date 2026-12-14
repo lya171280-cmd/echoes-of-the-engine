@@ -1,0 +1,22 @@
+{
+  "name": "echoes-of-the-engine",
+  "version": "1.0.0",
+  "description": "One hero, seven engines, one relay \u2014 an asset-free L\u00d6VE arcade game with a signed Android APK.",
+  "keywords": [
+    "love2d",
+    "lua",
+    "game",
+    "android",
+    "apk",
+    "arcade",
+    "godot",
+    "gamedev"
+  ],
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "run": "love game/",
+    "selftest": "ECHOES_SELFTEST=1 ECHOES_SHOTS=shots love game/",
+    "apk": "./build_apk.sh"
+  }
+}

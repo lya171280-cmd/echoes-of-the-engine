@@ -1,0 +1,6 @@
+# build artefacts
+game.love
+/tmp/
+*.idsig
+shots/
+game/save.json
