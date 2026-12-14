@@ -22,7 +22,8 @@ pipeline in which *seven different game engines* each produced one part of the w
 ## 🎮 Play it
 
 ### Android
-`dist/EchoesOfTheEngine.apk` — signed, ready to install (7.3 MB, minSdk 16, target 34).
+**[⬇ Download the APK](https://github.com/lya171280-cmd/echoes-of-the-engine/releases/latest/download/EchoesOfTheEngine.apk)** —
+signed, ready to install (7.3 MB, minSdk 16, target 34).
 
 ```bash
 adb install dist/EchoesOfTheEngine.apk
@@ -30,16 +31,17 @@ adb install dist/EchoesOfTheEngine.apk
 ```
 
 ### Desktop
+**[⬇ Download game.love](https://github.com/lya171280-cmd/echoes-of-the-engine/releases/latest/download/game.love)**
+and open it with [LÖVE 11.4+](https://love2d.org), or:
+
 ```bash
-# with LÖVE 11.4+ installed
-love game/
-# or double-click game.love / use the packaged .love in dist/
+git clone https://github.com/lya171280-cmd/echoes-of-the-engine.git
+cd echoes-of-the-engine && love game/
 ```
 
-### From source
-```bash
-git clone <this repo> && cd echoes && love game/
-```
+### CI
+Every push builds `game.love` and a signed APK in GitHub Actions
+([workflow](.github/workflows/build.yml)) — the artefacts are downloadable from each run.
 
 ## 🕹 Controls
 
